@@ -1,0 +1,14 @@
+app = "daily-verse-bot"
+kill_signal = "SIGINT"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  # Set in Fly using secrets: `fly secrets set DATABASE_URL=...`
+  PORT = "5050"
+
+[experimental]
+  allowed_public_ports = []
+
+# You can set regions, mounts, and other settings here. Update `app` to your chosen name.
